@@ -31,18 +31,32 @@ h1 {
     padding-top: 133px;
 }
 
-.main > ul {
-    list-style: none;
-    padding: 0;
+.main {
+    position: relative;
 }
 
-.main li {
+.left, .right {
+    position: absolute;
+    top: 0;
+    width: 49%;
+}
+
+.left {
+    left: 0;
+}
+
+.right {
+    right: 0;
+}
+
+
+.left > div, .right > div {
     margin: 100px 0;
     border-bottom: 1px solid #e4bb97;
     padding-bottom: 60px;
 }
 
-.main li > h2 {
+.main div > h2 {
     font-size: 28px;
     font-weight: 700;
     background-color: #aa8eb8;
@@ -50,7 +64,7 @@ h1 {
     text-transform: uppercase;
 }
 
-.main li > p {
+.main div > p {
     color: #454; /* #445544 */
     font-weight: 500;
     padding: 0 5px;
@@ -59,7 +73,7 @@ h1 {
     line-height: 1.5;
 }
 
-.main li > a {
+.main div > a {
     text-decoration: none;
     color: #214e34;
     font-weight: 600;
